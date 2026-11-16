@@ -1,5 +1,11 @@
 # Zigbee GAS counter
 
+## This project is now obsolete. Please check out the new project
+
+This project is based on ESP32C6 and the problem with this chip is battery consuption. It can't last for longer than a month or so on batteries. This is the main reason we moved the project to use nrf52840 chip and the seeedstudio chip. You can explore new project [here](https://github.com/IgnacioHR/ZigbeeGasCounterNCS)
+
+## Introduction
+
 This project is a DIY Zigbee-enabled gas meter that measures and tracks gas consumption. The device integrates with Zigbee2MQTT and Home Assistant, providing accurate readings for energy management and analysis. It’s designed to be battery-powered and operate autonomously, addressing common challenges of similar solutions.
 
 ## Features
